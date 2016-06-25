@@ -1,5 +1,5 @@
 Welcome to the TriggersPC wiki!
 
-[[Guide]]
+[[Safety Guide]]
 
 [[Credits]]
