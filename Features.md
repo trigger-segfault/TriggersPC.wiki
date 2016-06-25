@@ -29,6 +29,8 @@ Your PC in Trigger's PC offers unlimited storage space for anything your heart d
 * Store unlimited amounts of Pokémon in Your PC. Your PC also allows you to add multiple rows of Pokémon boxes that you can view individually.
 * Mark a game or Your PC row as a Living Dex. With this, any box that is labeled correctly will show faded images of the required Pokémon in every empty slot. The Format is *StartDex#-EndDex#* for regular boxes and *Unown* for Unown boxes.
 
+***
+
 ### Pokémon Settings
 
 Trigger's PC has a wide variety of options for modifying Pokémon in a way that doesn't break the important restrictions in the game.
@@ -46,3 +48,17 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * EV Training. Because Pokémon at level 100 can no longer gain EVs through battling, Trigger's PC offers a feature to level a Pokémon above 95 down to a minimum of level 95 to continue any EV training you want to do.
 * Round EVs. Any EVs above 252 will be lowered to 252 to free up some extra points. This fixes the silly issue where you can gain EVs past 252. EVs max at 255 but the last 3 EV points will never do anything because they're divided by 4 when calculating stats.
 * Fix Roaming IVs. The IVs of Roaming Pokémon in generation 3 are horribly crippled because most of them are cut from the Pokémon when it's caught. This will randomize and add in the missing IVs of the Pokémon so that it can be more viable in Battle Frontier and such.
+* Level Down. Level Down any Pokémon that can not be legitly acquired at level 5. This includes all Legendaries, Ditto, and Unown. This feature is intended for people that would like to use specific Pokémon in their playthrough.
+* Change Deoxys Form. Change the Deoxys form for the purpose of teaching it a specific move. Deoxys Form will not be saved in any game other than Your PC.
+
+***
+
+### Items, Decorations, and Pokéblocks
+
+* Send items, decorations, and Pokéblocks to other games with ease.
+* Store unlimited amounts of resources in Your PC.
+* See hidden information about a Pokéblock including the values for each flavor.
+* Put away decorations from your Secret Base or Bedroom without having to visit them.
+* Add and store any *important* item to your collection in Your PC. Here you can have a copy of every Key Item, Battle CD, and HM stored in your PC for hoarding/collection purposes.
+* Your PC features 4 groups that comprise the entirety of the items pocket. In-Battle Items, Valuable Items/Vitamins, Hold Items, and Misc Items.
+* Sort your items based on an order specific to the pocket you're in. Items in your Items Pocket will be sorted for most used items first while items in your PC will be sorted like-wise but in a different order.
