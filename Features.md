@@ -53,12 +53,42 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 
 ***
 
-### Items, Decorations, and Pokéblocks
+### Items, Decorations, Pokéblocks, Mail
 
-* Send items, decorations, and Pokéblocks to other games with ease.
+* Send items, decorations, Pokéblocks, and Mail to other games with ease.
 * Store unlimited amounts of resources in Your PC.
 * See hidden information about a Pokéblock including the values for each flavor.
 * Put away decorations from your Secret Base or Bedroom without having to visit them.
 * Add and store any *important* item to your collection in Your PC. Here you can have a copy of every Key Item, Battle CD, and HM stored in your PC for hoarding/collection purposes.
 * Your PC features 4 groups that comprise the entirety of the items pocket. In-Battle Items, Valuable Items/Vitamins, Hold Items, and Misc Items.
 * Sort your items based on an order specific to the pocket you're in. Items in your Items Pocket will be sorted for most used items first while items in your PC will be sorted like-wise but in a different order.
+
+***
+
+### Secret Bases
+
+* Edit your Secret Base in an easy-to-use editor.
+* Find the location of yours or any other secret bases with images showing their close-in location, and a pointer of where on the route the base is.
+* Register or Unregister Secret Bases. Technically this feature isn't too important as you may no longer bother trading records.
+* Modify the trainer and team or base of other Secret Bases stored in your game.
+* Send copies of secret bases to other games.
+* Import and Export Secret Bases to share with others as files.
+* Store copies of your Secret Bases on Your PC for easy access.
+
+***
+
+### Pokédex
+
+* Easily view the Pokédex or Strategy memo for your game.
+* See the count for the amount of unique dex number Pokémon living in your game.
+* See Oak's opinion on the completion of your Pokédex.
+* See how many Unown forms are contained in your game.
+* If the first encountered Pokémon in Colosseum or XD was shiny then it will show up shiny in the Strategy Memo.
+
+***
+
+### Events
+
+* Enjoy Event Distribution for all tickets to easily access Pokémon you can't normally obtain.
+* Obtain the Regi Dolls that were only obtainable from eReader cards handed out in Japan.
+* Obtain the Mythical Pokémon not catchable from the ticket events after completing the game.
