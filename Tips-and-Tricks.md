@@ -36,6 +36,6 @@ If you're using an emulator like [GBA4iOS](http://www.gba4iosapp.com/) then you 
 If you happen to be using [Dolphin]() to play Colosseum, XD, or Pokémon Box R&S then you may be aware that the memory card format is clunky and a pain to use. You may not be aware that there is a better option that allows easier syncing with a file that Trigger's PC can read without having to import or export.
 
 * Goto *Config > GameCube > Slot A* and select *GCI Folder* in the dropdown.
-* From here goto *Documents/Dolphin Emulator/GC/<your locality>* and create a folder called *Card A*.
+* From here goto *Documents/Dolphin Emulator/GC/"your locality"* and create a folder called *Card A*.
 * Now any saves stored in here will be loaded from and saved over by Dolphin instead of using the raw memory card file. [Example](http://i.imgur.com/c8KZ4NL.png)
 * Now all you need to do is add these saves to Trigger's PC and they will automatically both be up to date without any extra work.
