@@ -18,3 +18,9 @@
 **Inventory**
 
 * Ctrl/Shift+Left Click - Select Items/Decorations/Pokéblocks
+
+***
+
+### Secret Bases
+
+* To edit secret bases that are not your own. You need to store decorations to use in Your PC.
