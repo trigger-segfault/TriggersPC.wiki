@@ -2,6 +2,8 @@
 
 Trigger's PC is packed with features to make your experience with Gen 3 games even more enjoyable. They include improvements to convenience, speed, replayability, and customization.
 
+[Hello](#Your PC)
+
 ### Your PC
 
 Your PC in Trigger's PC offers unlimited storage space for anything your heart desires. With this, hoarding becomes extremely easy and effective.
