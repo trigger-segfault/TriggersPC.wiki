@@ -3,6 +3,7 @@
 Trigger's PC is packed with features to make your experience with Gen 3 games even more enjoyable. They include improvements to convenience, speed, replayability, and customization.
 
 [Hello](#Your PC)
+[Hello](#Settings)
 
 ### Your PC
 
