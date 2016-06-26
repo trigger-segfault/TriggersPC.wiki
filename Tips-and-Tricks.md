@@ -31,6 +31,8 @@ To edit secret bases that are not your own. You need to store decorations to use
 
 If you're using a mobile emulator like [GBA4iOS](http://www.gba4iosapp.com/) then you can take full advantage of the feature to sync saves to Dropbox. If you download the Dropbox application for Windows then you can add saves to Trigger's PC from the Dropbox folder on your computer. That way any changes made in-game or in-tool will automatically be synced to your emulator and computer.
 
+***
+
 ### Auto-Syncing GameCube Saves
 
 If you happen to be using [Dolphin Emulator](https://dolphin-emu.org/) to play Colosseum, XD, or Pokémon Box R&S then you may be aware that the memory card format is clunky and a pain to use. You may not be aware that there is a better option that allows easier syncing with a file that Trigger's PC can read without having to import or export.
