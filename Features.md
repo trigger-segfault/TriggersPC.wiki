@@ -92,3 +92,25 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * Enjoy Event Distribution for all tickets to easily access Pokémon you can't normally obtain.
 * Obtain the Regi Dolls that were only obtainable from eReader cards handed out in Japan.
 * Obtain the Mythical Pokémon not catchable from the ticket events after completing the game.
+
+***
+
+### Customization
+
+* Choose between RSE, FRLG, or Custom Sprites for every Pokémon. Or select them individually.
+* Choose between Gen 3 and Gen 6 box sprites. Gen 6 Box sprites come with shiny variants.
+* Choose to show Eggs in boxes as their respective Pokémon with an egg in the corner.
+* Choose to hide the information of Eggs for a more strict legit playstyle.
+* Choose to auto-sort Your PC items.
+* Edit the name and gender of your trainer. This will update every Pokémon caught by this trainer as well.
+* Add custom box wallpapers to use in Your PC.
+
+***
+
+### Search
+
+* Search for and sort Pokémon using a large range of values to choose from.
+* Search for Pokémon that will allow you to visit Mirage Island.
+* Search for Pokémon Eggs that will hatch shiny on a certain game.
+* Search for Pokémon with a strain of Pokérus. This strain is then stored in Your PC where it can be used to infect other Pokémon.
+* All three of these quick searches can be chosen as a startup option.
