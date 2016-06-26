@@ -23,7 +23,7 @@
 
 ### Secret Bases
 
-* To edit secret bases that are not your own. You need to store decorations to use in Your PC.
+To edit secret bases that are not your own. You need to store decorations to use in Your PC.
 
 ***
 
