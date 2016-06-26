@@ -1,9 +1,10 @@
-Welcome to the TriggersPC wiki!
+## Welcome to the Trigger's PC Wiki!
 
-[[Safety Guide]]
+Trigger's PC is a tool designed for legit purposes. There really aren't enough tools for legit-play out there sadly. However, note it does extend some of the boundaries of the game to increase replayability and customization.
 
-[[Features]]
+See the following links for all the information you'll need on Trigger's PC.
 
-[[Tips and Tricks]]
-
-[[Credits]]
+* **[[Safety Guide]]**
+* **[[Features]]**
+* **[[Tips and Tricks]]**
+* **[[Credits]]**
