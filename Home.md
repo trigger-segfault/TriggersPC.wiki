@@ -4,4 +4,6 @@ Welcome to the TriggersPC wiki!
 
 [[Features]]
 
+[[Tips and Tricks]]
+
 [[Credits]]
