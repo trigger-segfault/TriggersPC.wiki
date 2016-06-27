@@ -6,7 +6,7 @@ A Legit-Use Everything Bank and Save Manager for Gen 3
 
 Trigger's PC is a tool designed for legit purposes. There really aren't enough tools for legit-play out there sadly. However, note it does extend some of the boundaries of the game to increase replayability and customization.
 
-See the following links for all the information you'll need on Trigger's PC.
+See the following pages for all the information you'll need on Trigger's PC.
 
 * **[[Safety Guide]]**
 * **[[Features]]**
