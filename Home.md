@@ -18,5 +18,5 @@ See the following pages for all the information you'll need on Trigger's PC.
 
 ### Links
 
-* [Project Pokémon Page](https://projectpokemon.org/forums/showthread.php?48710) <sup>(Always up to date)</sup>
-* [Smogon Forums Page](http://www.smogon.com/forums/threads/triggers-pc-legit-gen-3-pokebank-itembank-and-save-manager-tool.3572880/)
+* **[Project Pokémon Page](https://projectpokemon.org/forums/showthread.php?48710)** <sup>(Always up to date)</sup>
+* **[Smogon Forums Page](http://www.smogon.com/forums/threads/3572880/)**
