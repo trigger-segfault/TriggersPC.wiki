@@ -13,3 +13,10 @@ See the following links for all the information you'll need on Trigger's PC.
 * **[[Tips and Tricks]]**
 * **[[Troubleshooting]]**
 * **[[Credits]]**
+
+***
+
+### Links
+
+* [Project Pokémon](https://projectpokemon.org/forums/showthread.php?48710)
+* [Smogon Forums](http://www.smogon.com/forums/threads/triggers-pc-legit-gen-3-pokebank-itembank-and-save-manager-tool.3572880/)
