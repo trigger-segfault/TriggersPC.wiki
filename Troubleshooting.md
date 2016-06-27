@@ -7,7 +7,7 @@
 
 ***
 
-### Getting Trigger's PC to Run
+### Running Trigger's PC
 
 * Make sure all the files and folders in the folder with the TriggersPC executable are in the same location. You cannot rename them or else Trigger's PC will not be able to find them.
 * Make sure you have .NET Framework 4.5 installed. If you're not sure if you have it installed just search for a download and the official website should pop up and install it again.
