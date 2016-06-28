@@ -1,6 +1,6 @@
 ## Guide to Collecting all Key Items
 
-Collecting all of the available Key Items may seem like an easy task but there are many that are easy to miss if you don't add them to your collection before losing them. Here you can find all the loseable Key Items and the time it takes before they are used up.
+Collecting all of the available Key Items may seem like an easy task but there are many that are easy to miss if you don't add them to your collection before losing them. Here you can find all the loseable Key Items and the time it takes before they are used up. Anything marked with *Unknown* will be filled in later.
 
 ### Ruby, Sapphire, and Emerald
 
