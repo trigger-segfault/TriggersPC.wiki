@@ -25,19 +25,19 @@
 * 344k GCI files for XD Games
 * 472k GCI files for Pokémon Box Games
 
-**ROM Hacks**
-
-* Use ROM Hacks in Trigger's PC at your own risk.
-* Support depends on the hack. If a ROM hack modifies too much of the game's save format then it's unlikely to work.
-* ROM Hacks with different Pokémon, Moves, or Items may load but may show incorrect data or cause corruption to your save.
-* If a ROM Hack removes any of the features that Trigger's PC can modify in a save then corruption to that portion of the save file is likely.
-
 **Languages**
 
 * All language games should be supported but there are some minor flaws with them.
 * Games in Japanese must be specifically flagged as Japanese by the user in the save Manager.
 * Any Pokémon with a non-English name will not have it's name correctly updated when evolving and such.
 * Mail in other languages will not have the Easy Chat translated, however this happens in the Pokémon games as well.
+
+**ROM Hacks**
+
+* Use ROM Hacks in Trigger's PC at your own risk.
+* Support depends on the hack. If a ROM hack modifies too much of the game's save format then it's unlikely to work.
+* ROM Hacks with different Pokémon, Moves, or Items may load but may show incorrect data or cause corruption to your save.
+* If a ROM Hack removes any of the features that Trigger's PC can modify in a save then corruption to that portion of the save file is likely.
 
 ***
 
