@@ -45,7 +45,7 @@ At the moment, GBA, XD, and Pokémon Box games must have been saved at least twi
 
 ### Bug Reporting
 
-* If an error window pops up, copy the exception error from the message box and post it on Project Pokémon, on the [forum page](https://projectpokemon.org/forums/showthread.php?48710), or through a private message in any medium. If you are posting it on the forum page make sure to use spoiler tags to condense the lengthy wall of text.
+* If an error window pops up, copy the exception error from the message box and post it on [Project Pokémon](https://projectpokemon.org/forums/showthread.php?48710), [GitHub Issues](https://github.com/trigger-death/TriggersPC/issues), or through a private message in any medium. If you are posting it on the forum page make sure to use spoiler tags to condense the lengthy wall of text.
 * Leave a description of what you were doing and see if you can reproduce the problem and provide instructions if you can.
 * If the error is Pokemon related it's usually helpful to provide what game types that are being used when this happens. Aka Your PC, GBA, Colosseum, XD, or Pokemon Box. Be specific if you're moving Pokemon from one game to another. and specify which is from and which is to.
 * It's still recommended to report a bug even if it has been reported before. It may help provide more information on what's causing it.
