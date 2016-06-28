@@ -39,13 +39,17 @@ Item|Lost|Lose Time|Games
 Item|Lost|Lose Time|Games
 :---|:---|:---|:---
 ![](http://cdn.bulbagarden.net/upload/e/ea/Bag_Razor_Claw_Sprite.png) Gear|Return to the Windmill in Pyrite Town|Immediate|Colo
-![](http://cdn.bulbagarden.net/upload/a/af/Bag_Machine_Part_Sprite.png) Powerup Part|Give to the Kid's Grid in The Under|Immediate|Colo
-![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Give to the Net in The Under|Immediate|Colo
-![](http://cdn.bulbagarden.net/upload/9/9b/Bag_Red_Card_Sprite.png) Red ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
+![](http://cdn.bulbagarden.net/upload/2/25/Bag_Dowsing_MCHN_IV_Sprite.png) Powerup Part|Give to the Kid's Grid in The Under|Immediate|Colo
+![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Give to the Net in The Under|Very Fast|Colo
+![](http://cdn.bulbagarden.net/upload/4/40/Bag_Point_Card_Sprite.png) Red ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/a/a1/Bag_Pass_Sprite.png) Grn ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/5/53/Bag_Blue_Card_Sprite.png) Blu ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/0/0f/Bag_Member_Card_Sprite.png) Ylw ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/2/26/Bag_Gold_Teeth_Sprite.png) Steel Teeth|Give to the mumbling man in The Under|Immediate|Colo
+![](http://cdn.bulbagarden.net/upload/6/66/Bag_Card_Key_Sprite.png) Card Key|Unknown|Unknown|Colo
+![](http://cdn.bulbagarden.net/upload/2/29/Bag_Basement_Key_III_Sprite.png) Maingate Key|Unknown|Unknown|Colo
+![](http://cdn.bulbagarden.net/upload/0/0c/Bag_Storage_Key_III_Sprite.png) Down St. Key|Unknown|Unknown|Colo
+![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Unknown|Unknown|Colo
 
 ### XD: Gale of Darkness
 
