@@ -36,7 +36,7 @@ At the moment, GBA, XD, and Pokémon Box games must have been saved at least twi
 
 **ROM Hacks**
 
-* Use ROM Hacks in Trigger's PC at your own risk.
+* Use ROM Hacks in Trigger's PC at your own risk. (They won't mess up you're other saves but their saves can be messed up)
 * Support depends on the hack. If a ROM hack modifies too much of the game's save format then it's unlikely to work.
 * ROM Hacks with different Pokémon, Moves, or Items may load but may show incorrect data or cause corruption to your save.
 * If a ROM Hack removes any of the features that Trigger's PC can modify in a save then corruption to that portion of the save file is likely.
