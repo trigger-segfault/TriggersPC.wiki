@@ -18,6 +18,8 @@
 
 ### Supported Games
 
+All 6 games for Gen 3 are supported in Trigger's PC.
+
 **Save Types**
 
 At the moment, GBA, XD, and Pokémon Box games must have been saved at least twice before loading, and Colosseum games must have been saved at least 3 times.
