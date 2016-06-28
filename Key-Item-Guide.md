@@ -61,3 +61,6 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/a/a7/Bag_Colress_MCHN_Sprite.png) System Lever|Replace at the top of Cipher Key Lair|Immediate|XD
 ![](http://cdn.bulbagarden.net/upload/c/ca/Bag_Pok%C3%A9_Radar_Sprite.png) Miror Radar|After catching the final Shadow Pokémon from Miror B.|Very Slow|XD
 ![](http://cdn.bulbagarden.net/upload/d/d5/Bag_Storage_Key_IV_Sprite.png) Gonzap's Key|Use on Gonzap's Pokécase in Snagem Hideout|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/a/af/Bag_Machine_Part_Sprite.png) Machine Part|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/9/9d/Bag_Permit_Sprite.png) ID Card|Unknown|Unknown|XD
