@@ -50,6 +50,7 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/2/29/Bag_Basement_Key_III_Sprite.png) Maingate Key|Unknown|Unknown|Colo
 ![](http://cdn.bulbagarden.net/upload/0/0c/Bag_Storage_Key_III_Sprite.png) Down St. Key|Unknown|Unknown|Colo
 ![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Unknown|Unknown|Colo/XD
+![](http://cdn.bulbagarden.net/upload/4/48/Bag_Cell_Battery_Sprite.png) Unanalyzed DNA Sample|Unknown|Unknown|Colo
 
 ### XD: Gale of Darkness
 
