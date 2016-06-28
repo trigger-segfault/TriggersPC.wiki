@@ -62,11 +62,11 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/c/ca/Bag_Pok%C3%A9_Radar_Sprite.png) Miror Radar|After catching the final Shadow Pokémon from Miror B.|Very Slow|XD
 ![](http://cdn.bulbagarden.net/upload/d/d5/Bag_Storage_Key_IV_Sprite.png) Gonzap's Key|Use on Gonzap's Pokécase in Snagem Hideout|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/a/af/Bag_Machine_Part_Sprite.png) Machine Part|Unknown|Unknown|XD
-![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Unknown|Unknown|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/9/9d/Bag_Permit_Sprite.png) ID Card|Unknown|Unknown|XD
-![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 1|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 2|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 3|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 4|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 5|Unknown|Unknown|Colo
+![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Unknown|Unknown|Colo/XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 1|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 2|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 3|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 4|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 5|Unknown|Unknown|XD
