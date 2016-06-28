@@ -66,9 +66,9 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Use on the elevator in the Pre Gym|Immediate|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/9/9d/Bag_Permit_Sprite.png) ID Card|Use on the elevator in the Cipher Lab|Unknown|XD
 ![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Unknown|Unknown|Colo/XD
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 1|Unknown|Very Fast|XD
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 2|Unknown|Very Fast|XD
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 3|Unknown|Very Fast|XD
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 4|Unknown|Very Fast|XD
-![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 5|Unknown|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 1|Return to Dr. Kaminko after use|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 2|Return to Dr. Kaminko after use|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 3|Return to Dr. Kaminko after use|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 4|Return to Dr. Kaminko after use|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 5|Return to Dr. Kaminko after use|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/c/c4/Bag_Contest_Pass_Sprite.png) Bonsley Card|Use to win Bingo|Varies|XD
