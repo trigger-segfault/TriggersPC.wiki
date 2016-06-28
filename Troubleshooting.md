@@ -32,7 +32,7 @@
 * ROM Hacks with different Pokémon, Moves, or Items may load but may show incorrect data or cause corruption to your save.
 * If a ROM Hack removes any of the features that Trigger's PC can modify in a save then corruption to that portion of the save file is likely.
 
-***Languages***
+**Languages**
 
 * All language games should be supported but there are some minor flaws with them.
 * Games in Japanese must be specifically flagged as Japanese by the user in the save Manager.
