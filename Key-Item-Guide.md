@@ -39,7 +39,11 @@ Item|Lost|Lose Time|Games
 Item|Lost|Lose Time|Games
 :---|:---|:---|:---
 ![](http://cdn.bulbagarden.net/upload/e/ea/Bag_Razor_Claw_Sprite.png) Gear|Return to the Windmill in Pyrite Town|Immediate|Colo
+![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Use on the Elevator to the Under|Immediate|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/2/25/Bag_Dowsing_MCHN_IV_Sprite.png) Powerup Part|Give to the Kid's Grid in The Under|Immediate|Colo
+![](http://cdn.bulbagarden.net/upload/2/29/Bag_Basement_Key_III_Sprite.png) Maingate Key|Use on the gate to the Shadow Pokémon Lab|Immediate|Colo
+![](http://cdn.bulbagarden.net/upload/0/0c/Bag_Storage_Key_III_Sprite.png) Down St. Key|Unknown|Unknown|Colo
+![](http://cdn.bulbagarden.net/upload/4/48/Bag_Cell_Battery_Sprite.png) Unanalyzed DNA Sample|Analyze the DNA Sample in The Shadow Pokémon Lab|Very Fast|Colo
 ![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Give to the Net in The Under|Very Fast|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/4/40/Bag_Point_Card_Sprite.png) Red ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/a/a1/Bag_Pass_Sprite.png) Grn ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
@@ -47,10 +51,6 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/0/0f/Bag_Member_Card_Sprite.png) Ylw ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/2/26/Bag_Gold_Teeth_Sprite.png) Steel Teeth|Give to the mumbling man in The Under|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/6/66/Bag_Card_Key_Sprite.png) Card Key|Open the East wing of the Shadow Pokémon Lab|Very Fast|Colo
-![](http://cdn.bulbagarden.net/upload/2/29/Bag_Basement_Key_III_Sprite.png) Maingate Key|Use on the gate to the Shadow Pokémon Lab|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/0/0c/Bag_Storage_Key_III_Sprite.png) Down St. Key|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Use on the Elevator to the Under|Immediate|Colo/XD
-![](http://cdn.bulbagarden.net/upload/4/48/Bag_Cell_Battery_Sprite.png) Unanalyzed DNA Sample|Analyze the DNA Sample in The Shadow Pokémon Lab|Very Fast|Colo
 
 ### XD: Gale of Darkness
 
@@ -58,14 +58,14 @@ Item|Lost|Lose Time|Games
 :---|:---|:---|:---
 ![](http://cdn.bulbagarden.net/upload/4/45/Bag_Shiny_Stone_Sprite.png) Sun Shard|Evolve Eevee into Espeon|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/b/b2/Bag_Dusk_Stone_Sprite.png) Moon Shard|Evolve Eevee into Umbreon|Very Fast|XD
-![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Music Disc|Play at the Mayor's Office|Immediate|XD
-![](http://cdn.bulbagarden.net/upload/a/a7/Bag_Colress_MCHN_Sprite.png) System Lever|Replace at the top of Cipher Key Lair|Immediate|XD
-![](http://cdn.bulbagarden.net/upload/c/ca/Bag_Pok%C3%A9_Radar_Sprite.png) Miror Radar|After catching the final Shadow Pokémon from Miror B.|Very Slow|XD
-![](http://cdn.bulbagarden.net/upload/d/d5/Bag_Storage_Key_IV_Sprite.png) Gonzap's Key|Use on Gonzap's Pokécase in Snagem Hideout|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/a/af/Bag_Machine_Part_Sprite.png) Machine Part|Return to the Pokémon HQ Lab|Immediate|XD
+![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Music Disc|Play at the Mayor's Office|Immediate|XD
 ![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Use on the elevator in the Pre Gym|Immediate|Colo/XD
+![](http://cdn.bulbagarden.net/upload/d/d5/Bag_Storage_Key_IV_Sprite.png) Gonzap's Key|Use on Gonzap's Pokécase in Snagem Hideout|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/a/a7/Bag_Colress_MCHN_Sprite.png) System Lever|Replace at the top of Cipher Key Lair|Immediate|XD
 ![](http://cdn.bulbagarden.net/upload/9/9d/Bag_Permit_Sprite.png) ID Card|Use on the elevator in the Cipher Lab|Unknown|XD
 ![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Unknown|Unknown|Colo/XD
+![](http://cdn.bulbagarden.net/upload/c/ca/Bag_Pok%C3%A9_Radar_Sprite.png) Miror Radar|After catching the final Shadow Pokémon from Miror B.|Very Slow|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 1|Return to Dr. Kaminko after use|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 2|Return to Dr. Kaminko after use|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 3|Return to Dr. Kaminko after use|Very Fast|XD
