@@ -21,9 +21,9 @@
 **Save Types**
 
 * Flash 64k or Flash 128k Battery files for GBA Games
-* 384k (+64) GCI files for Colosseum Games
-* 344k (+64) GCI files for XD Games
-* 472k (+64) GCI files for Pokémon Box Games
+* 384k (+64 with GCI Data) GCI files for Colosseum Games
+* 344k (+64 with GCI Data) GCI files for XD Games
+* 472k (+64 with GCI Data) GCI files for Pokémon Box Games
 
 **Languages**
 
