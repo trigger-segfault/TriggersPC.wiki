@@ -47,10 +47,10 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/0/0f/Bag_Member_Card_Sprite.png) Ylw ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/2/26/Bag_Gold_Teeth_Sprite.png) Steel Teeth|Give to the mumbling man in The Under|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/6/66/Bag_Card_Key_Sprite.png) Card Key|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/2/29/Bag_Basement_Key_III_Sprite.png) Maingate Key|Unknown|Unknown|Colo
+![](http://cdn.bulbagarden.net/upload/2/29/Bag_Basement_Key_III_Sprite.png) Maingate Key|Use on the gate to the Shadow Pokémon Lab|Unknown|Colo
 ![](http://cdn.bulbagarden.net/upload/0/0c/Bag_Storage_Key_III_Sprite.png) Down St. Key|Unknown|Unknown|Colo
-![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Unknown|Unknown|Colo/XD
-![](http://cdn.bulbagarden.net/upload/4/48/Bag_Cell_Battery_Sprite.png) Unanalyzed DNA Sample|Unknown|Unknown|Colo
+![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Use on the Elevator to the Under|Unknown|Colo/XD
+![](http://cdn.bulbagarden.net/upload/4/48/Bag_Cell_Battery_Sprite.png) Unanalyzed DNA Sample|Analyze the DNA Sample in The Shadow Pokémon Lab|Unknown|Colo
 
 ### XD: Gale of Darkness
 
