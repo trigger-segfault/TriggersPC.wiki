@@ -59,12 +59,12 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/4/45/Bag_Shiny_Stone_Sprite.png) Sun Shard|Evolve Eevee into Espeon|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/b/b2/Bag_Dusk_Stone_Sprite.png) Moon Shard|Evolve Eevee into Umbreon|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/a/af/Bag_Machine_Part_Sprite.png) Machine Part|Return to the Pokémon HQ Lab|Immediate|XD
+![](http://cdn.bulbagarden.net/upload/9/9d/Bag_Permit_Sprite.png) ID Card|Use on the elevator in the Cipher Lab|Immediate|XD
+![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Give to Bitt at the ONBS HQ|Very Fast|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Music Disc|Play at the Mayor's Office|Immediate|XD
 ![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Use on the elevator in the Pre Gym|Immediate|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/d/d5/Bag_Storage_Key_IV_Sprite.png) Gonzap's Key|Use on Gonzap's Pokécase in Snagem Hideout|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/a/a7/Bag_Colress_MCHN_Sprite.png) System Lever|Replace at the top of Cipher Key Lair|Immediate|XD
-![](http://cdn.bulbagarden.net/upload/9/9d/Bag_Permit_Sprite.png) ID Card|Use on the elevator in the Cipher Lab|Unknown|XD
-![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Data ROM|Unknown|Unknown|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/c/ca/Bag_Pok%C3%A9_Radar_Sprite.png) Miror Radar|After catching the final Shadow Pokémon from Miror B.|Very Slow|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 1|Return to Dr. Kaminko after use|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 2|Return to Dr. Kaminko after use|Very Fast|XD
