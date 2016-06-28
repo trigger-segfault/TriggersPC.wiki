@@ -46,3 +46,12 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/5/53/Bag_Blue_Card_Sprite.png) Blu ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/0/0f/Bag_Member_Card_Sprite.png) Ylw ID Badge|Place in the ball in Realgam Tower to open the door|Immediate|Colo
 ![](http://cdn.bulbagarden.net/upload/2/26/Bag_Gold_Teeth_Sprite.png) Steel Teeth|Give to the mumbling man in The Under|Immediate|Colo
+
+### XD: Gale of Darkness
+
+Item|Lost|Lose Time|Games
+:---|:---|:---|:---
+![](http://cdn.bulbagarden.net/upload/4/45/Bag_Shiny_Stone_Sprite.png) Sun Shard|Evolve Eevee into Espeon|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/b/b2/Bag_Dusk_Stone_Sprite.png) Moon Shard|Evolve Eevee into Umbreon|Very Fast|XD
+![](http://cdn.bulbagarden.net/upload/9/9a/Bag_TM_Normal_Sprite.png) Music Disc|Play at the Mayor's Office|Immediate|XD
+![](http://cdn.bulbagarden.net/upload/a/a7/Bag_Colress_MCHN_Sprite.png) System Lever|Replace at the top of Cipher Key Lair|Immediate|XD
