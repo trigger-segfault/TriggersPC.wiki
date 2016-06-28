@@ -20,7 +20,7 @@
 
 **Save Types**
 
-* 128k Battery files for GBA Games
+* Flash 64k or Flash 128k Battery files for GBA Games
 * 384k GCI files for Colosseum Games
 * 344k GCI files for XD Games
 * 472k GCI files for Pokémon Box Games
