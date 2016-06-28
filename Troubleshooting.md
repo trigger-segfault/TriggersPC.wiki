@@ -20,6 +20,8 @@
 
 **Save Types**
 
+At the moment, XD and Pokémon Box games must have been saved at least twice before loading, and Colosseum games must have been saved 3 times.
+
 * Flash 64k or Flash 128k Battery files for GBA Games
 * 384k (+64 with GCI Data) GCI files for Colosseum Games
 * 344k (+64 with GCI Data) GCI files for XD Games
