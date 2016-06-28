@@ -70,3 +70,4 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 3|Unknown|Unknown|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 4|Unknown|Unknown|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 5|Unknown|Unknown|XD
+![](http://cdn.bulbagarden.net/upload/c/c4/Bag_Contest_Pass_Sprite.png) Bonsley Card|Unknown|Unknown|XD
