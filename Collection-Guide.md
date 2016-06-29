@@ -26,8 +26,8 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/9/9d/Bag_Bike_Voucher_Sprite.png) Bike Voucher|Give to the Bike Shop Owner|Immediate|FRLG
 ![](http://cdn.bulbagarden.net/upload/5/55/Bag_Tea_Sprite.png) Tea|Share with the Guards to Saffron City|Immediate|FRLG
 ![](http://cdn.bulbagarden.net/upload/2/26/Bag_Gold_Teeth_Sprite.png) Gold Teeth|Give to the Warden in Fuchsia City|Very Fast|FRLG
-![](http://cdn.bulbagarden.net/upload/4/47/Bag_Helix_Fossil_Sprite.png) Helix Fossil|Revive at the Pokémon Lab|Slow|FRLG
-![](http://cdn.bulbagarden.net/upload/5/5f/Bag_Dome_Fossil_Sprite.png) Dome Fossil|Revive at the Pokémon Lab|Slow|FRLG
+![](http://cdn.bulbagarden.net/upload/4/47/Bag_Helix_Fossil_Sprite.png) Helix Fossil|Revive at the Pokémon Lab|Long|FRLG
+![](http://cdn.bulbagarden.net/upload/5/5f/Bag_Dome_Fossil_Sprite.png) Dome Fossil|Revive at the Pokémon Lab|Long|FRLG
 ![](http://cdn.bulbagarden.net/upload/5/58/Bag_Old_Amber_Sprite.png) Old Amber|Revive at the Pokémon Lab|Very Fast|FRLG
 ![](http://cdn.bulbagarden.net/upload/4/4d/Bag_Meteorite_Sprite.png) Meteorite|Give to Lostelle's father on Two Island|Fast|RSE/FRLG
 ![](http://cdn.bulbagarden.net/upload/2/2e/Bag_Tri-Pass_Sprite.png) Tri-Pass|Get the Rainbow Pass after giving the Ruby to Celio|Long|FRLG
@@ -65,7 +65,7 @@ Item|Lost|Lose Time|Games
 ![](http://cdn.bulbagarden.net/upload/0/03/Bag_Lift_Key_Sprite.png) Elevator Key|Use on the elevator in the Pre Gym|Immediate|Colo/XD
 ![](http://cdn.bulbagarden.net/upload/d/d5/Bag_Storage_Key_IV_Sprite.png) Gonzap's Key|Use on Gonzap's Pokécase in Snagem Hideout|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/a/a7/Bag_Colress_MCHN_Sprite.png) System Lever|Replace at the top of Cipher Key Lair|Immediate|XD
-![](http://cdn.bulbagarden.net/upload/c/ca/Bag_Pok%C3%A9_Radar_Sprite.png) Miror Radar|After catching the final Shadow Pokémon from Miror B.|Very Slow|XD
+![](http://cdn.bulbagarden.net/upload/c/ca/Bag_Pok%C3%A9_Radar_Sprite.png) Miror Radar|After catching the final Shadow Pokémon from Miror B.|Very Long|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 1|Return to Dr. Kaminko after use|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 2|Return to Dr. Kaminko after use|Very Fast|XD
 ![](http://cdn.bulbagarden.net/upload/e/ee/Bag_Seal_Case_Sprite.png) Voice Case 3|Return to Dr. Kaminko after use|Very Fast|XD
