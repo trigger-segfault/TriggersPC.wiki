@@ -92,6 +92,7 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * Enjoy Event Distribution for all tickets to easily access Pokémon you can't normally obtain.
 * Obtain the Regi Dolls that were only obtainable from eReader cards handed out in Japan.
 * Obtain the Mythical Pokémon not catchable from the ticket events after completing the game.
+* Obtain the second bike in RSE after completing the game.
 
 ***
 
