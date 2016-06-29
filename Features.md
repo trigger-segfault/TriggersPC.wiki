@@ -60,7 +60,7 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * See hidden information about a Pokéblock including the values for each flavor.
 * Put away decorations from your Secret Base or Bedroom without having to visit them.
 * Add and store any *important* item to your collection in Your PC. Here you can have a copy of every Key Item, Battle CD, and HM stored in your PC for hoarding/collection purposes.
-* Your PC features 4 groups that comprise the entirety of the items pocket. In-Battle Items, Valuable Items/Vitamins, Hold Items, and Misc Items.
+* Your PC features 4 groups that comprise the entirety of the items pocket. In-Battle Items, Valuable Items/Vitamins, Hold Items, and Other Items.
 * Sort your items based on an order specific to the pocket you're in. Items in your Items Pocket will be sorted for most used items first while items in your PC will be sorted like-wise but in a different order.
 
 ***
