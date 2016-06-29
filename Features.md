@@ -116,4 +116,4 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * Search for Pokémon Eggs that will hatch shiny on a certain game.
 * Search for Pokémon with a strain of Pokérus. This strain is then stored in Your PC where it can be used to infect other Pokémon.
 * All three of these quick searches can be chosen as a startup option.
-* Search for Items and Decorations so you never lose track of what game they're on. (Coming in v1.4.3.0)
+* Search for Items and Decorations so you never lose track of what game they're on.
