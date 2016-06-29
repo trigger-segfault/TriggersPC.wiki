@@ -84,6 +84,7 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * See Oak's opinion on the completion of your Pokédex.
 * See how many Unown forms are contained in your game.
 * If the first encountered Pokémon in Colosseum or XD was shiny then it will show up shiny in the Strategy Memo.
+* Filter the list of Pokemon to show what you're missing or what you have in the categories of Seen, Owned, and Living.
 
 ***
 
@@ -115,3 +116,4 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * Search for Pokémon Eggs that will hatch shiny on a certain game.
 * Search for Pokémon with a strain of Pokérus. This strain is then stored in Your PC where it can be used to infect other Pokémon.
 * All three of these quick searches can be chosen as a startup option.
+* Search for Items and Decorations so you never lose track of what game they're on. (Coming in v1.4.3.0)
