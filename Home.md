@@ -11,7 +11,7 @@ See the following pages for all the information you'll need on Trigger's PC.
 * **[[Safety Guide]]**
 * **[[Features]]**
 * **[[Tips and Tricks]]**
-* **[[Key Item Guide]]**
+* **[[Collection Guide]]**
 * **[[Troubleshooting]]**
 * **[[Credits]]**
 
