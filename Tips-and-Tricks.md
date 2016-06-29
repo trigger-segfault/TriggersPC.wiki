@@ -21,9 +21,9 @@
 
 ***
 
-### Secret Bases
+### Quick-Search Combo Boxes
 
-To edit secret bases that are not your own. You need to store decorations to use in Your PC.
+To quickly find the item in a combo box you are looking for, start to type in the name of it while selecting from it.
 
 ***
 
