@@ -22,7 +22,7 @@ All 6 games for Gen 3 are supported in Trigger's PC.
 
 **Save Types**
 
-* Flash 64KB or Flash 128KB Battery files for GBA Games <sup>(includes 136KB for an SD card method)</sup>
+* Flash 64KB or Flash 128KB Battery files for GBA Games <sup>(includes 136KB for an SD card format)</sup>
 * 384KB <sup>(+64 with GCI Data)</sup> GCI files for Colosseum Games
 * 344KB <sup>(+64 with GCI Data)</sup> GCI files for XD Games
 * 472KB <sup>(+64 with GCI Data)</sup> GCI files for Pokémon Box Games
