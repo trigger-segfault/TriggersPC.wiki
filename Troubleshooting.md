@@ -22,8 +22,6 @@ All 6 games for Gen 3 are supported in Trigger's PC.
 
 **Save Types**
 
-At the moment, GBA, XD, and Pokémon Box games must have been saved at least twice before loading, and Colosseum games must have been saved at least 3 times. (This will be fixed in the next version)
-
 * Flash 64KB or Flash 128KB Battery files for GBA Games
 * 384KB <sup>(+64 with GCI Data)</sup> GCI files for Colosseum Games
 * 344KB <sup>(+64 with GCI Data)</sup> GCI files for XD Games
