@@ -23,7 +23,7 @@
 
 ### Quick-Search Combo Boxes
 
-To quickly find the item in a combo box you are looking for, start to type in the name of it while selecting from it.
+To quickly find the item in a combo box you are looking for, start to type in the name of it while the dropdown is open.
 
 ***
 
