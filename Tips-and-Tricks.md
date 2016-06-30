@@ -39,7 +39,7 @@ Forms are a little trickier. These need to be store in *Front/Forms* and *FrontS
 
 ***
 
-### Custom Wallpaper for Your PC
+### Custom Wallpapers for Your PC
 
 Your PC allows you to use as many custom wallpapers as you like. To find where to store custom wallpapers goto *Trigger's PC Directory/Resources/Wallpapers*. Wallpapers must be 156x141 for best results. The name of the wallpaper will be the name that shows up in Your PC. Custom wallpapers are stored after the default wallpapers in alphabetical order in the dropdown.
 
