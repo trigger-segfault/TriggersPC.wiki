@@ -61,6 +61,4 @@ See [this Guide](http://www.howtogeek.com/howto/16226/) for information on how t
 
 ### Keep Missing Save Files
 
-(This feature will be coming in the next update)
-
 If you often load saves off of SD Cards that are not always connected to the computer, you can activate the *Keep Missing Save Files* option that will allow missing saves to stay hidden in Trigger's PC instead of removing them for not being present.
