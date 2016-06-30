@@ -27,6 +27,24 @@ To quickly find the item in a combo box you are looking for, start to type in th
 
 ***
 
+### Custom Pokémon Sprites
+
+To add custom Pokémon sprites goto *Trigger's PC Directory/Resources/Pokemon* and place the non shiny sprites in *Front* and the shiny sprites in *FrontShiny*. Name them with the Dex number formatted as *###.png*. Pokémon sprites must be 64x64 for best results. To use a custom Pokémon sprite goto *Settings > Pokémon Sprites > Use Custom* or select *Use Selection* and manually enable each custom sprite you want to use.
+
+Note: Spinda cannot have a custom sprite because the spot drawing code requires the original sprite.
+
+**Forms**
+
+Forms are a little trickier. These need to be store in *Front/Forms* and *FrontShiny/Forms*. The file should be named with the Dex number, a dash, and then the Form number. The naming format for forms is *###-##.png*. For Unown, A-Z is 00-25, ! is 26, and ? is 27. For Deoxys, 00 is Normal, 01 is Attack, 02 is Defense, and 03 is Speed. If you want to use custom forms, you will also have to place a custom sprite in the *Front* and *FrontShiny* folder just like for any Pokémon with no forms.
+
+***
+
+### Custom Wallpaper for Your PC
+
+Your PC allows you to use as many custom wallpapers as you like. To find where to store custom wallpapers goto *Trigger's PC Directory/Resources/Wallpapers*. Wallpapers must be 156x141 for best results. The name of the wallpaper will be the name that shows up in Your PC. Custom wallpapers are stored after the default wallpapers in alphabetical order in the dropdown.
+
+***
+
 ### Auto-Syncing GameCube Saves
 
 If you happen to be using [Dolphin Emulator](https://dolphin-emu.org/) to play Colosseum, XD, or Pokémon Box R&S then you may be aware that the memory card format is clunky and a pain to use. You may not be aware that there is a better option that allows easier syncing with a file that Trigger's PC can read without having to import or export.
