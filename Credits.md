@@ -1,8 +1,13 @@
-### Credits
+## Credits
+
+### Testers
 
 * Special thanks to [HaxAras](https://projectpokemon.org/forums/member.php?35481) for dedication to testing, bug reporting, and suggestions early in the tool's development. Without him Trigger's PC wouldn't be half of what it is now.
 * [Vladcik](https://projectpokemon.org/forums/member.php?57699) has been another huge help with testing and suggestions.
 * Thanks to [Sonic Blader](https://projectpokemon.org/forums/member.php?59348) for supplying numerous saves at specific moments in Colosseum for testing.
+
+### Other People
+
 * Big thanks to [Hugues Ross](huguesross.net) for writing a script to parse all of the Pokémon learnsets from Bulbapedia. Because of this, Pokémon can learn moves in Trigger's PC.
 * Gen VI Shiny Box Sprites created by [Dada_](https://www.reddit.com/user/dada_) and available [here](https://www.reddit.com/r/pokemon/comments/2ddtlv/i_made_some_shiny_pok%C3%A9mon_box_icons_for_all_721). These shiny sprites are MIT Licensed.
 * [Fugue Icon Pack](http://p.yusukekamiyamane.com/) used for various generic icons.
