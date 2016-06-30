@@ -1,6 +1,6 @@
 ## Credits
 
-### Testers
+### Helpful Testers
 
 * Special thanks to [HaxAras](https://projectpokemon.org/forums/member.php?35481) for dedication to testing, bug reporting, and suggestions early in the tool's development. Without him Trigger's PC wouldn't be half of what it is now.
 * [Vladcik](https://projectpokemon.org/forums/member.php?57699) has been another huge help with testing and suggestions.
