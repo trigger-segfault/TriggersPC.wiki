@@ -6,6 +6,7 @@
 * [Vladcik](https://projectpokemon.org/forums/member.php?57699) has been another huge help with testing and suggestions.
 * Thanks to [Sonic Blader](https://projectpokemon.org/forums/member.php?59348) and [Invader TAK](https://projectpokemon.org/forums/member.php?189) for supplying saves at specific moments in Colosseum and XD for testing, as well as being helpful with bug reporting.
 * Big thanks to [Hugues Ross](huguesross.net) for writing a script to parse all of the Pokémon learnsets from Bulbapedia. Because of this, Pokémon can learn moves in Trigger's PC.
+* Thanks to Dojorune for participating in a session of extensive stress testing and attempting to break Trigger's PC. We managed to find numerous bugs from minor to major.
 
 ### Resources Used
 
@@ -20,3 +21,4 @@
 * Source code for loading Pokémon Box R&S based off of [PokémonBoxSaveEditor](https://github.com/VitHuang/PokemonBoxSaveEditor).
 * Source code for drawing Spinda's spots based off of [PKMDS-Win32-DLL](https://github.com/codemonkey85/PKMDS-Win32-DLL/). Original guidelines for drawing Spinda's spots from [GatorShark's Spinda Documentation](http://www.freewebs.com/gatorshark/SpindaDocumentation.htm). [GatorShark's Spinda Painter](http://www.freewebs.com/gatorshark/Spinda%20Painter.htm) used for testing and comparing Spinda spot drawing.
 * Badge sprites posted [here](http://www.neoseeker.com/forums/24412/t1013210-diamond-trainer-card-contest-ii-theme-ice/) by GhostMember.
+* Magikarp Splash Screen Image made by [nganlamsong](http://nganlamsong.deviantart.com/) and can be viewed [here](http://nganlamsong.deviantart.com/art/129-Magikarp-472821837).
