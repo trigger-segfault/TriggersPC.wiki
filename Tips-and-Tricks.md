@@ -23,7 +23,7 @@
 
 ### Quick-Search Combo Boxes
 
-To quickly find the item in a combo box you are looking for, start to type in the name of it while the dropdown is open.
+To quickly find the item in a combo box you are looking for, start to type in the name of it while the dropdown is open. (This seems to not work in Windows 10 as it only searches for the starting letter you type.)
 
 ***
 
