@@ -11,3 +11,7 @@
 **Q: I can't activate an event in a copy of a save I already activated an event in.**
 
 **A:** This is because Trigger's PC can't store extra information on saves so it stores the Trainer and Secret ID of any game that activates an event. To work around this, open up Trigger's PC without your current *YourPC.trigspc* file and activate the event again, then switch back to your original *YourPC.trigspc* file.
+
+**Q: Why can't I move eggs to Colosseum or XD?**
+
+**A:** This is a physical limitation of those games. They originally don't allow trading eggs to them so Trigger's PC disallows it to for safety reasons.
