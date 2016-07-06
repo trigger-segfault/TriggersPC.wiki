@@ -27,6 +27,12 @@ To quickly find the item in a combo box you are looking for, start to type in th
 
 ***
 
+### Playing Pokémon Cries
+
+Trigger's PC supports the playing of cries when you click on a Pokémon's cry button in the summary viewer, and when you are evolving a Pokémon. To supply cry files just search for a download from any source as they are readily available then place them in *Resources/Pokemon/Cries*. The cries should be named in the format *###.wav/mp3* or *#.wav/mp3*.
+
+***
+
 ### Custom Pokémon Sprites
 
 To add custom Pokémon sprites goto *Trigger's PC Directory/Resources/Pokemon* and place the non shiny sprites in *Front* and the shiny sprites in *FrontShiny*. Name them with the Dex number formatted as *###.png*. Pokémon sprites must be 64x64 for best results. To use a custom Pokémon sprite goto *Settings > Pokémon Sprites > Use Custom* or select *Use Selection* and manually enable each custom sprite you want to use.
