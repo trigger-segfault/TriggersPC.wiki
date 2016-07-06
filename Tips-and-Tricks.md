@@ -29,7 +29,7 @@ To quickly find the item in a combo box you are looking for, start to type in th
 
 ### Playing Pokémon Cries
 
-Trigger's PC supports the playing of cries when you click on a Pokémon's cry button in the summary viewer, and when you are evolving a Pokémon. To supply cry files just search for a download from any source as they are readily available then place them in *Resources/Pokemon/Cries*. The cries should be named in the format *###.wav/mp3* or *#.wav/mp3*.
+Trigger's PC supports the playing of cries when you click on a Pokémon's cry button in the summary viewer, and when you are evolving a Pokémon. To supply cry files just search for a download from any source as they are readily available then place them in *Resources/Pokemon/Cries*. The cries must be named in the format *###.wav/mp3* or *#.wav/mp3*.
 
 ***
 
