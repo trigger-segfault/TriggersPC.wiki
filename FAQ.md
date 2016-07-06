@@ -15,3 +15,7 @@
 **Q: Why can't I move eggs to Colosseum or XD?**
 
 **A:** This is a physical limitation of those games. They originally don't allow trading eggs to them so Trigger's PC disallows it to for safety reasons.
+
+**Q: I feel this feature isn't very legit and shouldn't be included in Trigger's PC.**
+
+**A:** Legitimacy is very opinion-based. I don't want to remove features from everyone just because a few people don't like them. If people want to abuse certain features in Trigger's PC then they certainly can and I won't be able to stop them.
