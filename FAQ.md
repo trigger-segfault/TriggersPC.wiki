@@ -19,3 +19,7 @@
 **Q: I feel this feature isn't very legit and shouldn't be included in Trigger's PC.**
 
 **A:** Legitimacy is very opinion-based. I don't want to remove features from everyone just because a few people don't like them. If people want to abuse certain features in Trigger's PC then they certainly can and I won't be able to stop them.
+
+**Q: Why can't I open more than one instance of Trigger's PC at the same time?**
+
+**A:** It's a safety feature. If I didn't include that then a whole slew of problems could arise if you didn't realize you already had one instance opened.
