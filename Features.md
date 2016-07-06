@@ -27,6 +27,7 @@ Your PC in Trigger's PC offers unlimited storage space for anything your heart d
 * Release Eggs. Abandoning a Pokémon Egg in the wild with no one to care for it may be unethical but when you have boxes and boxes full of the things, then you've certainly reached the point where you couldn't care less.
 * View every single detail about a Pokémon in the summary page. Event the information the games hide.
 * Store unlimited amounts of Pokémon in Your PC. Your PC also allows you to add multiple rows of Pokémon boxes that you can view individually.
+* View and modify your party, daycare, and Purifier<sup>XD Only</sup>.
 * Mark a game or Your PC row as a Living Dex. With this, any box that is labeled correctly will show faded images of the required Pokémon in every empty slot. The Format is *StartDex#-EndDex#* for regular boxes and *Unown* for Unown boxes.
 
 ***
@@ -50,6 +51,8 @@ Trigger's PC has a wide variety of options for modifying Pokémon in a way that 
 * Fix Roaming IVs. The IVs of Roaming Pokémon in generation 3 are horribly crippled because most of them are cut from the Pokémon when it's caught. This will randomize and add in the missing IVs of the Pokémon so that it can be more viable in Battle Frontier and such.
 * Level Down. Level Down any Pokémon that can not be legitly acquired at level 5. This includes all Legendaries, Ditto, and Unown. This feature is intended for people that would like to use specific Pokémon in their playthrough.
 * Change Deoxys Form. Change the Deoxys form for the purpose of teaching it a specific move. Deoxys Form will not be saved in any game other than Your PC.
+* Wipe Condition. Remove all of the conditions stats and feel from your Pokémon in case you have messed up on feeding them the correct Pokéblocks.
+* Remove Ribbons. Remove all ribbons except the National Ribbon (The one for purifying a Pokémon) from your Pokémon.
 
 ***
 
