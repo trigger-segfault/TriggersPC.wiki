@@ -7,3 +7,7 @@
 **Q: Will any generation above Gen 3 be supported?**
 
 **A:** No later gens will not be supported. I have no experience with them so I can't really implement them, nor do I have any desire to.
+
+**Q: I can't activate an event in a copy of a save I already activated an event in.**
+
+**A:** This is because Trigger's PC can't store extra information on saves so it stores the Trainer and Secret ID of any game that activates an event. To work around this, open up Trigger's PC without your current *YourPC.trigspc* file and activate the event again, then switch back to your original *YourPC.trigspc* file.
