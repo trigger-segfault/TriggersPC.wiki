@@ -51,6 +51,18 @@ Your PC allows you to use as many custom wallpapers as you like. To find where t
 
 ***
 
+### Obtaining Pokémon Box R&S Eggs
+
+Pokémon stored in Pokémon Box keep track of the trainer who deposited them by storing their Trainer ID and Secret ID on the end of the Pokémon. Trigger's PC will do the exact same thing. To make sure the Pokémon stores the ID you want, first place it in the game you want the ID from then place it in Pokémon Box. Then when you start playing Pokémon Box with the game with the same ID you will get the eggs.
+
+**Notes**
+
+* Depositing Pokémon from Your PC won't help towards the Pokémon Count as you cannot play a game that has that ID without cheating.
+* Moving a Pokémon from one Pokémon Box file to another in Trigger's PC will not change the stored ID.
+* I may make this easier in the future by allowing the user to set the ID that is stored when depositing a Pokémon in Pokémon Box.
+
+***
+
 ### Auto-Syncing GameCube Saves
 
 If you happen to be using [Dolphin Emulator](https://dolphin-emu.org/) to play Colosseum, XD, or Pokémon Box R&S then you may be aware that the memory card format is clunky and a pain to use. You may not be aware that there is a better option that allows easier syncing with a file that Trigger's PC can read without having to import or export.
