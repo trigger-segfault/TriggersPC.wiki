@@ -59,7 +59,7 @@ Pokémon stored in Pokémon Box keep track of the trainer who deposited them by 
 
 * Depositing Pokémon from Your PC won't help towards the Pokémon Count as you cannot play a game that has that ID without cheating.
 * Moving a Pokémon from one Pokémon Box file to another in Trigger's PC will not change the stored ID.
-* If you would like to get each egg again without having to switch the games they were caught in, you can use a previous save before the eggs were acquired. Pokémon Box stores which eggs have been collected in the GBA save, Pokémon Box save.
+* If you would like to get each egg again without having to switch the games they were caught in, you can use a previous save before the eggs were acquired. Pokémon Box stores which eggs have been collected in the GBA save, not the Pokémon Box save.
 * I may make this easier in the future by allowing the user to set the ID that is stored whenever depositing a Pokémon in Pokémon Box.
 
 ***
