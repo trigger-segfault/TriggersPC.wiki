@@ -2,7 +2,7 @@
 
 Any bugs listed here are known but are difficult to solve or reproduce. If you have any information about these bugs then please report them.
 
-* Very rarely when selecting Pokémon, a selected group of Pokémon may disappear. Clicking on a row should fix the issue. It's assumed when this happens that the Pokémon are only visually gone.
+* None at the moment.
 
 ### Minor Bugs
 
