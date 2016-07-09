@@ -59,7 +59,7 @@ Pokémon stored in Pokémon Box keep track of the trainer who deposited them by 
 
 * Depositing Pokémon from Your PC won't help towards the Pokémon Count as you cannot play a game that has that ID without cheating.
 * Moving a Pokémon from one Pokémon Box file to another in Trigger's PC will not change the stored ID.
-* I may make this easier in the future by allowing the user to set the ID that is stored when depositing a Pokémon in Pokémon Box.
+* I may make this easier in the future by allowing the user to set the ID that is stored whenever depositing a Pokémon in Pokémon Box.
 
 ***
 
