@@ -4,6 +4,10 @@ Any bugs listed here are known but are difficult to solve or reproduce. If you h
 
 * None at the moment.
 
+### Database Errors
+
+* Manual Entry into the Database files was very tedious and likely allowed for some errors to appear. If you notice certain incorrect information about your Pokemon such as ability or type then please report it so it can be corrected.
+
 ### Minor Bugs
 
 These bugs are known but are minor in nature and have no effect whatsoever on your saves.
