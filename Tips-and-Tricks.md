@@ -14,6 +14,12 @@
 * W/S/Up/Down Toggle Pokémon Party and Daycare
 * Left Click Box Name - Box Options
 * Ctrl+Left Click - Select Pokémon
+* Ctrl+Click Box Name - Keep Selection and Select/Unselect Box
+* Z - Unselect All
+* X - Select All in Box
+* Ctrl+X - Keep Selection and Select/Unselect Box
+* C - Pickup All in Box
+* V - Place All in First Slot
 
 **Inventory**
 
