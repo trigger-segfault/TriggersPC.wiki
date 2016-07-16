@@ -24,6 +24,7 @@ Your PC in Trigger's PC offers unlimited storage space for anything your heart d
 * View up to 3 rows of Pokémon Boxes from 3 different games at a time. *(Your window must be tall enough to support each row.)*
 * Easily move Pokémon between games and boxes.
 * View and modify your party, daycare, and Purifier.
+* Withdraw Pokémon from the daycare and keep the moves it originally had when put in there.
 * Multi-select Pokémon with ctrl allowing you to move large amounts at a time.
 * Release Eggs. Abandoning a Pokémon Egg in the wild with no one to care for it may be unethical but when you have boxes and boxes full of the things, then you've certainly reached the point where you couldn't care less.
 * View every single detail about a Pokémon in the summary page. Event the information the games hide.
