@@ -23,3 +23,9 @@ Colosseum also uses a field in the [GameConfigData](https://github.com/trigger-s
 **Individual:** The bytes of interest contain multiple unrelated fields that are either separated on byte or bit boundaries.
 
 **Scaled:** The time units are not stored in an expected number, but may require multiplication or division to reach something usable (like with Colosseum).
+
+#### Leading theory
+
+The format is possibly stored in seconds, at offset `40`, as a double-precision float (Big Endian), where the high bit is completely ignored (treated as zero).
+
+All times converted this way seem realistic, with realistic hours for play time. The only concern is how most times have a very low difference between previous saves, often 1.5 minutes. 1m30s doesn't seem like nearly enough time for even a Pokemon battle, especially one with snagging involved.
