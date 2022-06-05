@@ -26,6 +26,37 @@ Colosseum also uses a field in the [GameConfigData](https://github.com/trigger-s
 
 #### Leading theory
 
-The format is possibly stored in seconds, at offset `40`, as a double-precision float (Big Endian), where the high bit is completely ignored (treated as zero).
+The format is possibly stored in seconds, at offset `40`, as a double-precision float (Big Endian), where the high bit is completely ignored (treated as zero). Alternatively the high bit is just insignificant, as the only save observed with it had a value approaching zero (`-2.3738365646881104e-306`), and it's assumed this save was created as the first for a new game. Meaning the value would represent no play time.
 
 All times converted this way seem realistic, with realistic hours for play time. The only concern is how most times have a very low difference between previous saves, often 1.5 minutes. 1m30s doesn't seem like nearly enough time for even a Pokemon battle, especially one with snagging involved.
+
+#### Changing the playtime property:
+
+**Note:** `BigEndian.ToDouble` and `BigEndian.WriteDouble` must be implemented.
+
+```cs
+public TimeSpan PlayTime {
+    get {
+        if (gameSave.GameType == GameTypes.Colosseum) {
+            return TimeSpan.FromSeconds((double)(BigEndian.ToUInt32(raw, 40) - 0x47000000) / 128);
+        }
+        else {
+            //byte hibit = (byte)(this.gameConfigData.raw[48] & 0x80);
+            //this.gameConfigData.raw[48] &= 0x7f;
+            TimeSpan time = TimeSpan.FromSeconds(BigEndian.ToDouble(this.gameConfigData.raw, 48));
+            //this.gameConfigData.raw[48] |= hibit;
+            return time;
+        }
+    }
+    set {
+        if (gameSave.GameType == GameTypes.Colosseum) {
+            BigEndian.WriteUInt32((uint)(value.TotalSeconds * 128) + 0x47000000, raw, 40);
+        }
+        else {
+            //byte hibit = (byte)(this.gameConfigData.raw[48] & 0x80);
+            BigEndian.WriteDouble(value.TotalSeconds, this.gameConfigData.raw, 48);
+            //this.gameConfigData.raw[48] |= hibit;
+        }
+    }
+}
+```
